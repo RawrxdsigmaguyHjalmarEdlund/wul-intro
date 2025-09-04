@@ -24,9 +24,20 @@
 
 <body>
     <main>
+        </main>
+<script>
+    function showHacked() {
+        document.getElementById('hacked-overlay').style.display = 'block';
+    }
+</script>
         <h1 style="font-size: 100px; text-align: center;">Hjalmar</h1>
         <img src="realistic-sob-crying-emoji.png" alt="Bild" onclick="document.getElementById('emoji-sound').play()">¨
         <audio id="emoji-sound"src="clash-royale-king-cry.mp3"></audio>
+        <img src="BUTTON-d-2.jpg" alt="Bild2" onclick= "showHacked(); onclick=document.getElementById('Dsound').play()">
+        <audio id="Dsound" src="danger-alarm-sound-effect-meme.mp3"></audio>
+        <div id="hacked-overlay" style="display: none; position: fixed; top: 0; left:0; width: 100vw; height: 100vh; background-color: black; z-index: 9999;">
+            <img src="you_have_been_hacked.webp" alt="hacked" style="width: 100vw; height: 100vh; object-fit:cover;">
+        </div>
     </main>
 </body>
 

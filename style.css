@@ -1,0 +1,31 @@
+        main {
+            max-width: 50rem;
+            margin-inline: auto;
+        }
+       img{
+            max-width: 100%;
+            width: 100%;       
+       }
+        body{
+            margin: 0;
+            padding: 0;
+        }
+       nav{
+        background-color: greenyellow;
+        color: brown;
+        font-size: 50px;
+        padding: 6rem;
+       }
+
+       ul {
+        margin: 0;
+        list-style: none;
+        display: flex;
+        gap: 5rem;
+        li > a {
+            text-decoration: cornflowerblue;
+        }
+        li > a:hover {
+                text-decoration: underline;
+            }
+       }
